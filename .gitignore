@@ -1,0 +1,14 @@
+# Playdate build artifacts
+*.pdx/
+*.pdz
+build/
+
+# macOS
+.DS_Store
+._*
+
+# Editors / local tooling
+*.swp
+*.swo
+*~
+.claude/settings.local.json
